@@ -2,3 +2,4 @@ test file
 first create
 add
 2026/5/1
+gti status の確認
